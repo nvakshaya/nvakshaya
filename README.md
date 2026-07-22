@@ -15,21 +15,21 @@
 
 ## 🌟 Featured Projects
 
-### ❤️ CardioPulse
+### CardioPulse
 AI-powered heart disease risk prediction system with:
 - Random Forest model
 - Risk visualization
 - PDF report generation
 - Interactive analytics dashboard
 
-### 🎫 Smart Ticket AI
+### Smart Ticket AI
 Intelligent ticket analysis web application that:
 - Classifies support tickets using AI/ML
 - Identifies ticket categories and priorities
 - Helps automate customer support workflows
 - Built using Python, Flask, and machine learning techniques
 
-### ✨ GlowGuide
+### GlowGuide
 AI-based skin recommendation platform that:
 - Analyzes user skin concerns
 - Suggests personalized skincare routines
@@ -41,7 +41,7 @@ AI-based skin recommendation platform that:
 - Cloud Computing (Azure & AWS)
 - SQL Optimization
 
-## 📫 Connect with me
+## Connect with me
 - LinkedIn: https://www.linkedin.com/in/n-v-akshaya
 - Email: nyathaakshaya@gmail.com
 
