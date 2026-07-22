@@ -43,7 +43,7 @@ AI-based skin recommendation platform that:
 
 ## 📫 Connect with me
 - LinkedIn: https://www.linkedin.com/in/n-v-akshaya
-- Email: your-nyathaakshaya@gmail.com
+- Email: nyathaakshaya@gmail.com
 
 <!--
 **nvakshaya/nvakshaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
